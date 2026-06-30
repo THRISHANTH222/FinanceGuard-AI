@@ -1,0 +1,11 @@
+{
+  "name": "financeguard-ai-root",
+  "version": "1.0.0",
+  "description": "FinanceGuard AI Application - Root Workspace",
+  "scripts": {
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "dev": "node start-dev.js"
+  }
+}
